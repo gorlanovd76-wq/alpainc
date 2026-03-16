@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpainc - Промышленный альпинизм</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Прелоадер с анимацией альпиниста -->
+    <div class="preloader" id="preloader">
+        <div class="climbing-animation">
+            <div class="rope"></div>
+            <div class="climber">
+                <div class="climber-body"></div>
+                <div class="climber-head"></div>
+                <div class="helmet"></div>
+                <div class="climber-arms"></div>
+                <div class="gear"></div>
+                <div class="carabiner"></div>
+            </div>
+            <div class="building"></div>
+        </div>
+        <div class="loading-text">
+            <h2>Alpainc</h2>
+            <p>Промышленный альпинизм</p>
+            <div class="loading-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Основной контент сайта -->
+    <div class="content" id="content">
+        <!-- Шапка -->
+        <header class="header">
+            <div class="container header-container">
+                <a href="#" class="logo">
+                    <div class="logo-icon">A</div>
+                    <span class="logo-text">Alpainc<span class="logo-dot">.</span></span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#home" class="nav-link active">Главная</a></li>
+                        <li class="nav-item"><a href="#services" class="nav-link">Услуги</a></li>
+                        <li class="nav-item"><a href="#about" class="nav-link">О нас</a></li>
+                        <li class="nav-item"><a href="#portfolio" class="nav-link">Портфолио</a></li>
+                        <li class="nav-item"><a href="#pricing" class="nav-link">Цены</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link">Контакты</a></li>
+                    </ul>
+                    <div class="mobile-menu-btn" id="mobileMenuBtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+                <div class="header-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:+79991234567">+7 (921) 502-67-85</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Главный баннер -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Высота — наша стихия, безопасность — наш принцип</h1>
+                    <p class="hero-subtitle">Профессиональные услуги промышленного альпинизма для юридических и физических лиц</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Заказать выезд</a>
+                        <a href="#services" class="btn btn-secondary">Наши услуги</a>
+                    </div>
+                </div>
+                <div class="hero-features">
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="feature-text">100% безопасность</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                        <div class="feature-text">Срочный выезд</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-award"></i></div>
+                        <div class="feature-text">5 лет опыта</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-ruble-sign"></i></div>
+                        <div class="feature-text">Лучшие цены</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Услуги -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Наши услуги</h2>
+                    <p class="section-subtitle">Полный спектр высотных работ любой сложности</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-window-restore"></i>
+                        </div>
+                        <h3 class="service-title">Мойка окон и фасадов</h3>
+                        <p class="service-description">Профессиональная очистка стеклянных, каменных и композитных фасадов</p>
+                        <ul class="service-list">
+                            <li>Мойка высотных окон</li>
+                            <li>Очистка вентилируемых фасадов</li>
+                            <li>Удаление строительных загрязнений</li>
+                        </ul>
+                        <div class="service-price">от 100 ₽/м²</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3 class="service-title">Ремонт фасадов</h3>
+                        <p class="service-description">Герметизация швов, реставрация и ремонт фасадных конструкций</p>
+                        <ul class="service-list">
+                            <li>Герметизация межпанельных швов</li>
+                            <li>Ремонт балконов и лоджий</li>
+                            <li>Восстановление кирпичной кладки</li>
+                        </ul>
+                        <div class="service-price">от 300 ₽/м²</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h3 class="service-title">Уборка снега и сосулек</h3>
+                        <p class="service-description">Безопасное удаление снега, наледи и сосулек с крыш и фасадов</p>
+                        <ul class="service-list">
+                            <li>Удаление снежных масс</li>
+                            <li>Сбивание сосулек и наледи</li>
+                            <li>Очистка водостоков</li>
+                        </ul>
+                        <div class="service-price">от 5 000 ₽/объект</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-roller"></i>
+                        </div>
+                        <h3 class="service-title">Покраска и обработка</h3>
+                        <p class="service-description">Покраска металлоконструкций, антикоррозийная обработка</p>
+                        <ul class="service-list">
+                            <li>Покраска труб и вышек</li>
+                            <li>Антикоррозийная обработка</li>
+                            <li>Покрытие огнезащитными составами</li>
+                        </ul>
+                        <div class="service-price">от 200 ₽/м²</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3 class="service-title">Монтажные работы</h3>
+                        <p class="service-description">Установка и обслуживание оборудования на высоте</p>
+                        <ul class="service-list">
+                            <li>Монтаж кондиционеров</li>
+                            <li>Установка антенн и камер</li>
+                            <li>Монтаж рекламных конструкций</li>
+                        </ul>
+                        <div class="service-price">от 3 000 ₽/объект</div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h3 class="service-title">Кровельные работы</h3>
+                        <p class="service-description">Ремонт и обслуживание кровли любой сложности</p>
+                        <ul class="service-list">
+                            <li>Ремонт мягкой кровли</li>
+                            <li>Замена элементов кровли</li>
+                            <li>Установка снегозадержателей</li>
+                        </ul>
+                        <div class="service-price">от 400 ₽/м²</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О компании -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="section-header">
+                            <h2 class="section-title">Компания Alpainc</h2>
+                            <p class="section-subtitle">Работаем на высоте с 2020 года</p>
+                        </div>
+                        <p>Мы — команда профессиональных промышленных альпинистов с многолетним опытом работы на объектах любой сложности. Наша специализация — высотные работы в условиях городской застройки.</p>
+                        <p>Безопасность для нас — не просто слово. Все наши сотрудники имеют необходимые сертификаты и регулярно проходят обучение. Мы используем только сертифицированное оборудование от ведущих мировых производителей.</p>
+
+                        <div class="advantages">
+                            <div class="advantage">
+                                <div class="advantage-icon"><i class="fas fa-user-check"></i></div>
+                                <div class="advantage-text">
+                                    <h4>Квалифицированные специалисты</h4>
+                                    <p>Все альпинисты имеют удостоверения и опыт от 5 лет</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <div class="advantage-icon"><i class="fas fa-medal"></i></div>
+                                <div class="advantage-text">
+                                    <h4>Гарантия качества</h4>
+                                    <p>Даем гарантию на все виды работ до 3 лет</p>
+                                </div>
+                            </div>
+                            <div class="advantage">
+                                <div class="advantage-icon"><i class="fas fa-file-contract"></i></div>
+                                <div class="advantage-text">
+                                    <h4>Полный пакет документов</h4>
+                                    <p>Лицензии, страховки, сертификаты СРО, договора</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-frame">
+                            <div class="stats">
+                                <div class="stat">
+                                    <div class="stat-number">5+</div>
+                                    <div class="stat-text">лет опыта</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-number">50+</div>
+                                    <div class="stat-text">объектов</div>
+                                </div>
+                                <div class="stat">
+                                    <div class="stat-number">24/7</div>
+                                    <div class="stat-text">срочный выезд</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Портфолио -->
+        <section class="portfolio" id="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Наши работы</h2>
+                    <p class="section-subtitle">Реализованные проекты</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image" style="background-color: #4a6fa5;"></div>
+                        <div class="portfolio-content">
+                            <h3>Мойка фасада бизнес-центра</h3>
+                            <p>Очистка стеклянного фасада высотного здания в центре города</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Мойка</span>
+                                <span class="tag">Фасад</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image" style="background-color: #6b9080;"></div>
+                        <div class="portfolio-content">
+                            <h3>Ремонт кирпичной кладки</h3>
+                            <p>Восстановление исторического фасада памятника архитектуры</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Ремонт</span>
+                                <span class="tag">Кирпич</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image" style="background-color: #a4c3b2;"></div>
+                        <div class="portfolio-content">
+                            <h3>Покраска водонапорной башни</h3>
+                            <p>Антикоррозийная обработка и покраска металлической конструкции</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Покраска</span>
+                                <span class="tag">Металл</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Контакты</h2>
+                    <p class="section-subtitle">Свяжитесь с нами для расчета стоимости</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Адрес</h4>
+                                <p>г. Рязань, ул. Зеленая, д. 29, офис 1</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Телефон</h4>
+                                <p><a href="tel:+79991234567">+7 (921) 502-67-85</a></p>
+                                <p>Работаем круглосуточно</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@alpainc.ru">alpainc@mail.ru</a></p>
+                                <p>Ответим в течение 2 часов</p>
+                            </div>
+                        </div>
+                        <div class="contact-social">
+                            <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Оставьте заявку</h3>
+                        <p>Мы перезвоним вам в течение 15 минут</p>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Ваше имя" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" placeholder="Телефон" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="service">
+                                    <option value="" disabled selected>Выберите услугу</option>
+                                    <option value="cleaning">Мойка окон и фасадов</option>
+                                    <option value="repair">Ремонт фасадов</option>
+                                    <option value="snow">Уборка снега и сосулек</option>
+                                    <option value="painting">Покраска и обработка</option>
+                                    <option value="mounting">Монтажные работы</option>
+                                    <option value="roof">Кровельные работы</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" rows="4" placeholder="Дополнительная информация"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <a href="#" class="logo">
+                            <div class="logo-icon">A</div>
+                            <span class="logo-text">Alpainc<span class="logo-dot">.</span></span>
+                        </a>
+                        <p>Профессиональный промышленный альпинизм в Рязанской и Московской области</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Услуги</h4>
+                        <ul>
+                            <li><a href="#services">Мойка окон и фасадов</a></li>
+                            <li><a href="#services">Ремонт фасадов</a></li>
+                            <li><a href="#services">Уборка снега и сосулек</a></li>
+                            <li><a href="#services">Покраска и обработка</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Компания</h4>
+                        <ul>
+                            <li><a href="#about">О нас</a></li>
+                            <li><a href="#portfolio">Портфолио</a></li>
+                            <li><a href="#contact">Контакты</a></li>
+                            <li><a href="#">Документы</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-cta">
+                        <h4>Готовы к сотрудничеству?</h4>
+                        <a href="tel:+79991234567" class="footer-phone">+7 (921) 502-67-85</a>
+                        <p>Круглосуточно, без выходных</p>
+                        <a href="#contact" class="btn btn-secondary">Заказать звонок</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2023 Alpainc. Все права защищены.</p>
+                    <p>ИП Горланов Д.И., ОГРНИП 322402700040980</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
